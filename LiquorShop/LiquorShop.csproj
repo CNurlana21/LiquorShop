@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\css\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\css\bootstrap\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\css\css\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\fonts\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\fonts\flaticon\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\images\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\js\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\scss\.DS_Store" />
+    <None Include="wwwroot\assest\LiquorShopTemplate-main\LiquorShopTemplate-main\scss\bootstrap\.DS_Store" />
+  </ItemGroup>
+
+</Project>
