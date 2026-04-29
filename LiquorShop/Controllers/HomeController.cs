@@ -1,4 +1,5 @@
 ﻿using LiquorShop.Models;
+using LiquorShop.Models.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 
 namespace LiquorShop.Controllers
@@ -7,39 +8,24 @@ namespace LiquorShop.Controllers
     {
         public IActionResult Index()
         {
-            //        List<Slider> sliders = new List<Slider>
-            //{
-            //    new Slider { Id = 1, Image = "slider1.jpg", Title = "Welcome" },
-            //    new Slider { Id = 2, Image = "slider2.jpg", Title = "Sale" }
-            //};
-
-            //        return View(sliders);
-            //        var products = new List<Product>
-            //{
-            //    new Product { Id = 1, Name = "Shoes", Price = 50, Image = "shoe.jpg" },
-            //    new Product { Id = 2, Name = "Bag", Price = 80, Image = "bag.jpg" }
-            //};
-
-            //        return View(products);
-            var sliders = new List<Slider>()
-    {
-        new Slider { Title = "Welcome", Subtitle = "Best drinks", ImageUrl = "slide-1.jpg" },
-        new Slider { Title = "New Collection", Subtitle = "Try now", ImageUrl = "slide-2.jpg" }
-    };
-
-            var products = new List<Product>()
-    {
-        new Product { Name = "Whisky", Price = 25, ImageUrl = "prod-1.jpg" },
-        new Product { Name = "Vodka", Price = 30, ImageUrl = "prod-2.jpg" }
-    };
-
             var vm = new HomeVM
             {
-                Sliders = sliders,
-                Products = products
+                Sliders = new List<Slider>
+                {
+                    new Slider { Id = 1, Title = "Slider 1", ImageUrl = "/images/slider1.jpg" },
+                    new Slider { Id = 2, Title = "Slider 2", ImageUrl = "/images/slider2.jpg" },
+                    new Slider { Id = 3, Title = "Slider 3", ImageUrl = "/images/slider3.jpg" }
+                },
+                Products = new List<Product>
+                {
+                    new Product { Id = 1, Name = "Product 1", Price = 19.99m, Image = "/images/product1.jpg" },
+                    new Product { Id = 2, Name = "Product 2", Price = 29.99m, Image = "/images/product2.jpg" },
+                    new Product { Id = 3, Name = "Product 3", Price = 39.99m, Image = "/images/product3.jpg" }
+                }
             };
 
             return View(vm);
         }
+
     }
 }
